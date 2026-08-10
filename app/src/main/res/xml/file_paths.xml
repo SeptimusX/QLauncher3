@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外部存储根目录 -->
+    <external-path name="external_files" path="." />
+    <!-- Books 目录的具体路径 -->
+    <external-path name="books" path="Books" />
+</paths>

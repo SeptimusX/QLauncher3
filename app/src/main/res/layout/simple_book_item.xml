@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/book_item_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- 封面区域 -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="10"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/book_cover"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:background="@null" />
+
+    </FrameLayout>
+
+    <!-- 书名 -->
+    <TextView
+        android:id="@android:id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.5"
+        android:gravity="center"
+        android:textColor="@android:color/black"
+        android:textSize="15dp"
+        android:textAppearance="@null"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingTop="4dip" />
+
+    <!-- 作者 -->
+    <TextView
+        android:id="@android:id/text2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.5"
+        android:gravity="center"
+        android:textColor="@android:color/darker_gray"
+        android:textSize="13dp"
+        android:textAppearance="@null"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingBottom="0dip" />
+
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 书籍封面大小 (正方形) -->
+    <dimen name="book_cover_size">120dp</dimen>
+</resources>

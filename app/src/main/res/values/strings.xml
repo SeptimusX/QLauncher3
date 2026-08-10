@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">QLauncher3</string>
+
+    <!-- 标签页 -->
+    <string name="tab_apps">Apps</string>
+    <string name="tab_books">Books</string>
+
+    <!-- Apps标签页 -->
+    <string name="app_icon">应用图标</string>
+    <string name="apps_refresh_message">刷新应用列表</string>
+    <string name="no_apps_found">找不到可启动的应用</string>
+
+    <!-- Books标签页 -->
+    <string name="book_cover">书籍封面</string>
+    <string name="books_refresh_message">刷新书籍列表</string>
+    <string name="no_books_found">Books目录中没有找到电子书文件</string>
+    <string name="books_permission_required">需要存储权限才能访问Books目录</string>
+    <string name="books_permission_denied">存储权限被拒绝</string>
+
+    <!-- 书籍格式 -->
+    <string name="format_pdf">PDF</string>
+    <string name="format_epub">EPUB</string>
+    <string name="format_mobi">MOBI</string>
+    <string name="format_azw3">AZW3</string>
+
+    <!-- 阅读进度 -->
+    <string name="progress_read">已读 %d%%</string>
+    <string name="progress_unread">未读</string>
+
+    <!-- 打开书籍 -->
+    <string name="choose_reader">选择阅读器</string>
+    <string name="no_reader_found">未找到可用的阅读器</string>
+    <string name="install_reader_prompt">请安装支持该格式的阅读器</string>
+
+    <!-- Launcher设置 -->
+    <string name="set_default_launcher_title">设置为默认主屏幕</string>
+    <string name="set_default_launcher_message">建议将本应用设置为默认主屏幕以获得最佳体验。</string>
+    <string name="button_ok">确定</string>
+    <string name="button_cancel">取消</string>
+    <string name="button_later">稍后</string>
+    <string name="button_never_show">不再提示</string>
+
+    <!-- 错误信息 -->
+    <string name="error_loading_books">加载书籍失败</string>
+    <string name="error_loading_apps">加载应用失败</string>
+    <string name="error_book_not_found">书籍文件不存在</string>
+    <string name="error_no_permission">需要存储权限</string>
+    <string name="error_unknown">发生未知错误</string>
+
+    <!-- 作者 -->
+    <string name="author_unknown">未知</string>
+
+    <!-- Books目录 -->
+    <string name="books_directory">/Books</string>
+    <string name="books_directory_create">Books目录不存在，请先创建该目录</string>
+</resources>
